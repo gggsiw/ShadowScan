@@ -95,7 +95,6 @@ python ShadowScan.Py
 
 ## 👨‍💻 Authors
 
-- **Arjun Bohara**  
 - **E3ROR404**
 
 ---
